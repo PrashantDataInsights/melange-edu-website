@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" role="img" aria-label="Neutral mark for University of Melbourne">
+  <rect x="1" y="1" width="118" height="62" rx="18" fill="#fffdf8" stroke="#d9cab5" stroke-width="2"/>
+  <circle cx="34" cy="32" r="18" fill="#eff5ef" stroke="#719a78" stroke-width="1.5"/>
+  <text x="34" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#2c2c2c">UM</text>
+  <path d="M62 23h38M62 32h32M62 41h26" stroke="#8b6f47" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+</svg>
