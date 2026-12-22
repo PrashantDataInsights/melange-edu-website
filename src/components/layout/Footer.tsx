@@ -60,39 +60,41 @@ export function Footer() {
         </div>
 
                 <div className="footer-col footer-contact">
-          <h3>Contact</h3>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(2, 1fr)",
-              gap: "0.5rem 1.25rem",
-              marginBottom: "0.5rem",
-            }}
-          >
-            {siteConfig.phones.map((phone) => (
-              <a
-                key={phone.raw}
-                href={`tel:${phone.raw}`}
-                style={{ display: "flex", alignItems: "center", gap: "0.4rem", whiteSpace: "nowrap" }}
-              >
-                <Phone aria-hidden="true" size={16} />
-                {phone.display}
-              </a>
-            ))}
-          </div>
-          <a href={buildWhatsAppLink()} target="_blank" rel="noreferrer">
-            <MessageCircle aria-hidden="true" size={16} />
-            WhatsApp MELANGE EDU
-          </a>
-          <a href={`mailto:${siteConfig.email}`}>
-            <Mail aria-hidden="true" size={16} />
-            {siteConfig.email}
-          </a>
-          <p>
-            <MapPin aria-hidden="true" size={16} />
-            {fullAddress}
-          </p>
-        </div>
+  <h3>Contact</h3>
+
+  {/* All 4 Phone Numbers */}
+  {siteConfig.phones.map((phone) => (
+    <div key={phone.raw} className="footer-phone-row">
+      <a href={`tel:${phone.raw}`}>
+        <Phone aria-hidden="true" size={16} />
+        {phone.display}
+      </a>
+      <a
+        href={buildWhatsAppLink(siteConfig.whatsappDefaultMessage, phone.whatsapp)}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={`Chat on WhatsApp with ${phone.display}`}
+        className="footer-phone-wa"
+      >
+        <MessageCircle aria-hidden="true" size={16} />
+      </a>
+    </div>
+  ))}
+
+  {/* Default WhatsApp button bhi rahega */}
+  <a href={buildWhatsAppLink()} target="_blank" rel="noreferrer">
+    <MessageCircle aria-hidden="true" size={16} />
+    WhatsApp MELANGE EDU
+  </a>
+  <a href={`mailto:${siteConfig.email}`}>
+    <Mail aria-hidden="true" size={16} />
+    {siteConfig.email}
+  </a>
+  <p>
+    <MapPin aria-hidden="true" size={16} />
+    {fullAddress}
+  </p>
+</div>
       </div>
       <div className="site-container footer-bottom">
         <span>© {new Date().getFullYear()} {siteConfig.companyName}. All rights reserved.</span>
