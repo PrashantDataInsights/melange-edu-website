@@ -10,9 +10,9 @@ export const siteConfig = {
   companyName: "MELANGE EDU",
   tagline: "Your Success Is Our Dream",
   siteUrl: "https://www.melangeedu.com",
-  phoneDisplay: "+91 89688 83916",
-  phoneRaw: "+918968883916",
-  whatsappNumber: "918968883916",
+  phoneDisplay: "+91 9571110016",
+  phoneRaw: "+91 9571110016",
+  whatsappNumber: "+91 9571110016",
   phones: [
     { display: "+91 89688 83916", raw: "+918968883916", whatsapp: "918968883916" },{ display: "+91 95711 10016", raw: "+919571110016", whatsapp: "919571110016" },
      { display: "+91 95880 58502", raw: "+919588058502", whatsapp: "919588058502" },{ display: "+91 95295 55543", raw: "+919529555543", whatsapp: "919529555543" },  
