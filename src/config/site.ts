@@ -14,10 +14,8 @@ export const siteConfig = {
   phoneRaw: "+918968883916",
   whatsappNumber: "918968883916",
   phones: [
-    { display: "+91 89688 83916", raw: "+918968883916", whatsapp: "918968883916" },
-    { display: "+91 95711 10016", raw: "+919571110016", whatsapp: "919571110016" },
-    { display: "+91 95880 58502", raw: "+919588058502", whatsapp: "919588058502" },
-    { display: "+91 95295 55543", raw: "+919529555543", whatsapp: "919529555543" },
+    { display: "+91 89688 83916", raw: "+918968883916", whatsapp: "918968883916" },{ display: "+91 95711 10016", raw: "+919571110016", whatsapp: "919571110016" },
+     { display: "+91 95880 58502", raw: "+919588058502", whatsapp: "919588058502" },{ display: "+91 95295 55543", raw: "+919529555543", whatsapp: "919529555543" },  
   ],
   whatsappDefaultMessage:
     "Hello MELANGE EDU, I would like academic/research support. Please help me with my requirement.",
