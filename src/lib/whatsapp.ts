@@ -4,7 +4,9 @@ export function buildWhatsAppLink(
   message: string = siteConfig.whatsappDefaultMessage,
   phoneNumber: string = siteConfig.whatsappNumber
 ) {
-  return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+  const cleanNumber = phoneNumber.replace(/\D/g, "");
+  return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
 }
 
 export function buildServiceMessage(serviceName: string) {
