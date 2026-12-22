@@ -61,8 +61,7 @@ export function Footer() {
 
         <div className="footer-col footer-contact">
           <h3>Contact</h3>
-         <div className="footer-col footer-contact">
-  <h3>Contact</h3>
+         
   {siteConfig.phones.map((phone) => (
     <a key={phone.raw} href={`tel:${phone.raw}`}>
       <Phone aria-hidden="true" size={16} />
