@@ -154,15 +154,7 @@ export function Header() {
           </div>
 
           <div className="nav-cta">
-            <a
-  className="nav-phone"
-  href={whatsappHref}
-  target="_blank"
-  rel="noreferrer"
-  aria-label="Chat on WhatsApp"
->
-  <MessageCircle aria-hidden="true" size={18} />
-</a>
+            
             <a className="button button-primary" href={whatsappHref} target="_blank" rel="noreferrer">
               <MessageCircle aria-hidden="true" size={17} />
               Hire Writer
