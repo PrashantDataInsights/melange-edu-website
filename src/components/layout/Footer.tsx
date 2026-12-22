@@ -61,10 +61,14 @@ export function Footer() {
 
         <div className="footer-col footer-contact">
           <h3>Contact</h3>
-          <a href={`tel:${siteConfig.phoneRaw}`}>
-            <Phone aria-hidden="true" size={16} />
-            {siteConfig.phoneDisplay}
-          </a>
+         <div className="footer-col footer-contact">
+  <h3>Contact</h3>
+  {siteConfig.phones.map((phone) => (
+    <a key={phone.raw} href={`tel:${phone.raw}`}>
+      <Phone aria-hidden="true" size={16} />
+      {phone.display}
+    </a>
+  ))}
           <a href={buildWhatsAppLink()} target="_blank" rel="noreferrer">
             <MessageCircle aria-hidden="true" size={16} />
             WhatsApp MELANGE EDU
