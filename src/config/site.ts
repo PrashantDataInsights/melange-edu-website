@@ -12,7 +12,7 @@ export const siteConfig = {
   siteUrl: "https://www.melangeedu.com",
   phoneDisplay: "9571110016",
   phoneRaw: "+91 9571110016",
-  whatsappNumber: "+91 9571110016",
+  whatsappNumber: "919571110016",
   phones: [
     { display: "+91 89688 83916", raw: "+918968883916", whatsapp: "918968883916" },
     { display: "+91 95711 10016", raw: "+919571110016", whatsapp: "919571110016" },
