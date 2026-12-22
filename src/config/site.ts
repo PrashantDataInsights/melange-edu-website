@@ -10,7 +10,7 @@ export const siteConfig = {
   companyName: "MELANGE EDU",
   tagline: "Your Success Is Our Dream",
   siteUrl: "https://www.melangeedu.com",
-  phoneDisplay: "+91 9571110016",
+  phoneDisplay: "9571110016",
   phoneRaw: "+91 9571110016",
   whatsappNumber: "+91 9571110016",
   phones: [
