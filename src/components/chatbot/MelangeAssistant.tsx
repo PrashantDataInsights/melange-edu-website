@@ -161,7 +161,7 @@ export function MelangeAssistant() {
           aria-label="Open MELANGE EDU Assistant"
           onClick={() => setOpen(true)}
         >
-          <span>Need help? Chat</span>
+          <span>AskMelange </span>
           <MessageCircle aria-hidden="true" size={24} />
         </button>
       ) : (
